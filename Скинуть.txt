@@ -1,0 +1,364 @@
+(.venv) PS C:\prototype 1\prototype 1> streamlit run app.py
+2026-12-10 10:28:06.511 Uvicorn server started on :::8501
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://10.0.14.173:8501
+
+[ingest_pdf] старт: Алгебра 8 класс Макарычев Ю.Н. 2024.pdf
+[offset] labels найдены, но тривиальны (дублируют PDF-номера), пропускаю
+[offset] sequential: -1, conf=0.97 (96/99 страниц совпали)
+[extract_pages] ./tmp_a05523b7c2261657251716a11bbd8246.pdf: 321 страниц
+[extract_pages] offset=-1, confidence=0.97
+[extract_pages] Проверка: PDF → печатная
+[extract_pages]   PDF 1 → (пропуск)
+[extract_pages]   PDF 2 → 1
+[extract_pages]   PDF 5 → 4
+[extract_pages]   PDF 10 → 9
+[extract_pages]   PDF 50 → 49
+[extract_pages]   PDF 321 → 320
+[extract_pages] обработано 20/321 страниц
+[extract_pages] обработано 40/321 страниц
+[extract_pages] обработано 60/321 страниц
+[extract_pages] обработано 80/321 страниц
+[extract_pages] обработано 100/321 страниц
+[extract_pages] обработано 120/321 страниц
+[extract_pages] обработано 140/321 страниц
+[extract_pages] обработано 160/321 страниц
+[extract_pages] обработано 180/321 страниц
+[extract_pages] обработано 200/321 страниц
+[extract_pages] обработано 220/321 страниц
+[extract_pages] обработано 240/321 страниц
+[extract_pages] обработано 260/321 страниц
+[extract_pages] обработано 280/321 страниц
+[extract_pages] обработано 300/321 страниц
+[extract_pages] обработано 320/321 страниц
+[extract_pages] пропущено 1 страниц (обложка/титул)
+[ingest_pdf] нарезано 1230 чанков
+[ingest_pdf] эмбеддинги 50/1230
+[ingest_pdf] эмбеддинги 100/1230
+[ingest_pdf] эмбеддинги 150/1230
+[ingest_pdf] эмбеддинги 200/1230
+[ingest_pdf] эмбеддинги 250/1230
+[ingest_pdf] эмбеддинги 300/1230
+[ingest_pdf] эмбеддинги 350/1230
+[ingest_pdf] эмбеддинги 400/1230
+[ingest_pdf] эмбеддинги 450/1230
+[ingest_pdf] эмбеддинги 500/1230
+[ingest_pdf] эмбеддинги 550/1230
+[ingest_pdf] эмбеддинги 600/1230
+[ingest_pdf] эмбеддинги 650/1230
+[ingest_pdf] эмбеддинги 700/1230
+[ingest_pdf] эмбеддинги 750/1230
+[ingest_pdf] эмбеддинги 800/1230
+[ingest_pdf] эмбеддинги 850/1230
+[ingest_pdf] эмбеддинги 900/1230
+[ingest_pdf] эмбеддинги 950/1230
+[ingest_pdf] эмбеддинги 1000/1230
+[ingest_pdf] эмбеддинги 1050/1230
+[ingest_pdf] эмбеддинги 1100/1230
+[ingest_pdf] эмбеддинги 1150/1230
+[ingest_pdf] эмбеддинги 1200/1230
+[ingest_pdf] готово: 1230 / 1230 чанков
+[ingest_pdf] старт: Биология 10 класс Пасечник В.В. 2024.pdf
+[offset] labels найдены, но тривиальны (дублируют PDF-номера), пропускаю
+[offset] sequential: -1, conf=0.97 (96/99 страниц совпали)
+[extract_pages] ./tmp_33776b16503412fc8066c88387a3725f.pdf: 225 страниц
+[extract_pages] offset=-1, confidence=0.97
+[extract_pages] Проверка: PDF → печатная
+[extract_pages]   PDF 1 → (пропуск)
+[extract_pages]   PDF 2 → 1
+[extract_pages]   PDF 5 → 4
+[extract_pages]   PDF 10 → 9
+[extract_pages]   PDF 50 → 49
+[extract_pages]   PDF 225 → 224
+[extract_pages] обработано 20/225 страниц
+[extract_pages] обработано 40/225 страниц
+[extract_pages] обработано 60/225 страниц
+[extract_pages] обработано 80/225 страниц
+[extract_pages] обработано 100/225 страниц
+[extract_pages] обработано 120/225 страниц
+[extract_pages] обработано 140/225 страниц
+[extract_pages] обработано 160/225 страниц
+[extract_pages] обработано 180/225 страниц
+[extract_pages] обработано 200/225 страниц
+[extract_pages] обработано 220/225 страниц
+[extract_pages] пропущено 1 страниц (обложка/титул)
+[ingest_pdf] нарезано 1196 чанков
+[ingest_pdf] эмбеддинги 50/1196
+[ingest_pdf] эмбеддинги 100/1196
+[ingest_pdf] эмбеддинги 150/1196
+[ingest_pdf] эмбеддинги 200/1196
+[ingest_pdf] эмбеддинги 250/1196
+[ingest_pdf] эмбеддинги 300/1196
+[ingest_pdf] эмбеддинги 350/1196
+[ingest_pdf] эмбеддинги 400/1196
+[ingest_pdf] эмбеддинги 450/1196
+[ingest_pdf] эмбеддинги 500/1196
+[ingest_pdf] эмбеддинги 550/1196
+[ingest_pdf] эмбеддинги 600/1196
+[ingest_pdf] эмбеддинги 650/1196
+[ingest_pdf] эмбеддинги 700/1196
+[ingest_pdf] эмбеддинги 750/1196
+[ingest_pdf] эмбеддинги 800/1196
+[ingest_pdf] эмбеддинги 850/1196
+[ingest_pdf] эмбеддинги 900/1196
+[ingest_pdf] эмбеддинги 950/1196
+[ingest_pdf] эмбеддинги 1000/1196
+[ingest_pdf] эмбеддинги 1050/1196
+[ingest_pdf] эмбеддинги 1100/1196
+[ingest_pdf] эмбеддинги 1150/1196
+[ingest_pdf] готово: 1196 / 1196 чанков
+[ingest_pdf] старт: География 7 класс Алексеев А.И. 2024.pdf
+[offset] labels найдены, но тривиальны (дублируют PDF-номера), пропускаю
+[offset] sequential: -1, conf=0.94 (93/99 страниц совпали)
+[extract_pages] ./tmp_b954cee669c483871c41d2561621dc8a.pdf: 257 страниц
+[extract_pages] offset=-1, confidence=0.94
+[extract_pages] Проверка: PDF → печатная
+[extract_pages]   PDF 1 → (пропуск)
+[extract_pages]   PDF 2 → 1
+[extract_pages]   PDF 5 → 4
+[extract_pages]   PDF 10 → 9
+[extract_pages]   PDF 50 → 49
+[extract_pages]   PDF 257 → 256
+[extract_pages] обработано 20/257 страниц
+[extract_pages] обработано 40/257 страниц
+[extract_pages] обработано 60/257 страниц
+[extract_pages] обработано 80/257 страниц
+[extract_pages] обработано 100/257 страниц
+[extract_pages] обработано 120/257 страниц
+[extract_pages] обработано 140/257 страниц
+[extract_pages] обработано 160/257 страниц
+[extract_pages] обработано 180/257 страниц
+[extract_pages] обработано 200/257 страниц
+[extract_pages] обработано 220/257 страниц
+[extract_pages] обработано 240/257 страниц
+[extract_pages] пропущено 1 страниц (обложка/титул)
+[ingest_pdf] нарезано 1318 чанков
+[ingest_pdf] эмбеддинги 50/1318
+[ingest_pdf] эмбеддинги 100/1318
+[ingest_pdf] эмбеддинги 150/1318
+[ingest_pdf] эмбеддинги 200/1318
+[ingest_pdf] эмбеддинги 250/1318
+[ingest_pdf] эмбеддинги 300/1318
+[ingest_pdf] эмбеддинги 350/1318
+[ingest_pdf] эмбеддинги 400/1318
+[ingest_pdf] эмбеддинги 450/1318
+[ingest_pdf] эмбеддинги 500/1318
+[ingest_pdf] эмбеддинги 550/1318
+[ingest_pdf] эмбеддинги 600/1318
+[ingest_pdf] эмбеддинги 650/1318
+[ingest_pdf] эмбеддинги 700/1318
+[ingest_pdf] эмбеддинги 750/1318
+[ingest_pdf] эмбеддинги 800/1318
+[ingest_pdf] эмбеддинги 850/1318
+[ingest_pdf] эмбеддинги 900/1318
+[ingest_pdf] эмбеддинги 950/1318
+[ingest_pdf] эмбеддинги 1000/1318
+[ingest_pdf] эмбеддинги 1050/1318
+[ingest_pdf] эмбеддинги 1100/1318
+[ingest_pdf] эмбеддинги 1150/1318
+[ingest_pdf] эмбеддинги 1200/1318
+[ingest_pdf] эмбеддинги 1250/1318
+[ingest_pdf] эмбеддинги 1300/1318
+[ingest_pdf] готово: 1318 / 1318 чанков
+[ingest_pdf] старт: История древнего мира 5 класс Мединский В.Р. 2025.pdf
+[offset] sequential: +0, conf=0.97 (97/100 страниц совпали)
+[extract_pages] ./tmp_bfa4231946df58e7399bd68492b0e269.pdf: 304 страниц
+[extract_pages] offset=+0, confidence=0.97
+[extract_pages] Проверка: PDF → печатная
+[extract_pages]   PDF 1 → 1
+[extract_pages]   PDF 2 → 2
+[extract_pages]   PDF 5 → 5
+[extract_pages]   PDF 10 → 10
+[extract_pages]   PDF 50 → 50
+[extract_pages]   PDF 304 → 304
+[extract_pages] обработано 20/304 страниц
+[extract_pages] обработано 40/304 страниц
+[extract_pages] обработано 60/304 страниц
+[extract_pages] обработано 80/304 страниц
+[extract_pages] обработано 100/304 страниц
+[extract_pages] обработано 120/304 страниц
+[extract_pages] обработано 140/304 страниц
+[extract_pages] обработано 160/304 страниц
+[extract_pages] обработано 180/304 страниц
+[extract_pages] обработано 200/304 страниц
+[extract_pages] обработано 220/304 страниц
+[extract_pages] обработано 240/304 страниц
+[extract_pages] обработано 260/304 страниц
+[extract_pages] обработано 280/304 страниц
+[extract_pages] обработано 300/304 страниц
+[ingest_pdf] нарезано 1339 чанков
+[ingest_pdf] эмбеддинги 50/1339
+[ingest_pdf] эмбеддинги 100/1339
+[ingest_pdf] эмбеддинги 150/1339
+[ingest_pdf] эмбеддинги 200/1339
+[ingest_pdf] эмбеддинги 250/1339
+[ingest_pdf] эмбеддинги 300/1339
+[ingest_pdf] эмбеддинги 350/1339
+[ingest_pdf] эмбеддинги 400/1339
+[ingest_pdf] эмбеддинги 450/1339
+[ingest_pdf] эмбеддинги 500/1339
+[ingest_pdf] эмбеддинги 550/1339
+[ingest_pdf] эмбеддинги 600/1339
+[ingest_pdf] эмбеддинги 650/1339
+[ingest_pdf] эмбеддинги 700/1339
+[ingest_pdf] эмбеддинги 750/1339
+[ingest_pdf] эмбеддинги 800/1339
+[ingest_pdf] эмбеддинги 850/1339
+[ingest_pdf] эмбеддинги 900/1339
+[ingest_pdf] эмбеддинги 950/1339
+[ingest_pdf] эмбеддинги 1000/1339
+[ingest_pdf] эмбеддинги 1050/1339
+[ingest_pdf] эмбеддинги 1100/1339
+[ingest_pdf] эмбеддинги 1150/1339
+[ingest_pdf] эмбеддинги 1200/1339
+[ingest_pdf] эмбеддинги 1250/1339
+[ingest_pdf] эмбеддинги 1300/1339
+[ingest_pdf] готово: 1339 / 1339 чанков
+[ingest_pdf] старт: Физика 7 класс Перышкин И.М. 2026.pdf
+[offset] PDF сканированный (нет текстового слоя) — запускаю OCR-стратегию
+[offset] OCR-стратегия: обрабатываю 20 страниц (dpi=150) — может занять 30-60 секунд...
+[offset] OCR: обработано 5/20 страниц
+[offset] OCR: обработано 10/20 страниц
+[offset] OCR: обработано 15/20 страниц
+[offset] OCR: обработано 20/20 страниц
+[offset] OCR sequential: +0, conf=0.60 (12/20 страниц совпали)
+[extract_pages] ./tmp_2b68a25a8b2448e543fc1316aaef7c23.pdf: 239 страниц
+[extract_pages] offset=+0, confidence=0.60
+[extract_pages] Проверка: PDF → печатная
+[extract_pages]   PDF 1 → 1
+[extract_pages]   PDF 2 → 2
+[extract_pages]   PDF 5 → 5
+[extract_pages]   PDF 10 → 10
+[extract_pages]   PDF 50 → 50
+[extract_pages]   PDF 239 → 239
+[extract_pages] обработано 20/239 страниц
+[extract_pages] обработано 40/239 страниц
+[extract_pages] обработано 60/239 страниц
+[extract_pages] обработано 80/239 страниц
+[extract_pages] обработано 100/239 страниц
+[extract_pages] обработано 120/239 страниц
+[extract_pages] обработано 140/239 страниц
+[extract_pages] обработано 160/239 страниц
+[extract_pages] обработано 180/239 страниц
+[extract_pages] обработано 200/239 страниц
+[extract_pages] обработано 220/239 страниц
+[ingest_pdf] нарезано 1062 чанков
+[ingest_pdf] эмбеддинги 50/1062
+[ingest_pdf] эмбеддинги 100/1062
+[ingest_pdf] эмбеддинги 150/1062
+[ingest_pdf] эмбеддинги 200/1062
+[ingest_pdf] эмбеддинги 250/1062
+[ingest_pdf] эмбеддинги 300/1062
+[ingest_pdf] эмбеддинги 350/1062
+[ingest_pdf] эмбеддинги 400/1062
+[ingest_pdf] эмбеддинги 450/1062
+[ingest_pdf] эмбеддинги 500/1062
+[ingest_pdf] эмбеддинги 550/1062
+[ingest_pdf] эмбеддинги 600/1062
+[ingest_pdf] эмбеддинги 650/1062
+[ingest_pdf] эмбеддинги 700/1062
+[ingest_pdf] эмбеддинги 750/1062
+[ingest_pdf] эмбеддинги 800/1062
+[ingest_pdf] эмбеддинги 850/1062
+[ingest_pdf] эмбеддинги 900/1062
+[ingest_pdf] эмбеддинги 950/1062
+[ingest_pdf] эмбеддинги 1000/1062
+[ingest_pdf] эмбеддинги 1050/1062
+[ingest_pdf] готово: 1062 / 1062 чанков
+[ingest_pdf] старт: Обществознание 9 класс Бродовская Е.В. 2026.pdf
+[offset] labels: -2, conf=1.00
+[offset] sequential: -2, conf=0.98 (96/98 страниц совпали)
+[extract_pages] ./tmp_83cbb03564c123d1e0fed93a56b59b66.pdf: 243 страниц
+[extract_pages] offset=-2, confidence=0.98
+[extract_pages] Проверка: PDF → печатная
+[extract_pages]   PDF 1 → (пропуск)
+[extract_pages]   PDF 2 → (пропуск)
+[extract_pages]   PDF 5 → 3
+[extract_pages]   PDF 10 → 8
+[extract_pages]   PDF 50 → 48
+[extract_pages]   PDF 243 → 241
+[extract_pages] обработано 20/243 страниц
+[extract_pages] обработано 40/243 страниц
+[extract_pages] обработано 60/243 страниц
+[extract_pages] обработано 80/243 страниц
+[extract_pages] обработано 100/243 страниц
+[extract_pages] обработано 120/243 страниц
+[extract_pages] обработано 140/243 страниц
+[extract_pages] обработано 160/243 страниц
+[extract_pages] обработано 180/243 страниц
+[extract_pages] обработано 200/243 страниц
+[extract_pages] обработано 220/243 страниц
+[extract_pages] обработано 240/243 страниц
+[extract_pages] пропущено 2 страниц (обложка/титул)
+[ingest_pdf] нарезано 1236 чанков
+[ingest_pdf] эмбеддинги 50/1236
+[ingest_pdf] эмбеддинги 100/1236
+[ingest_pdf] эмбеддинги 150/1236
+[ingest_pdf] эмбеддинги 200/1236
+[ingest_pdf] эмбеддинги 250/1236
+[ingest_pdf] эмбеддинги 300/1236
+[ingest_pdf] эмбеддинги 350/1236
+[ingest_pdf] эмбеддинги 400/1236
+[ingest_pdf] эмбеддинги 450/1236
+[ingest_pdf] эмбеддинги 500/1236
+[ingest_pdf] эмбеддинги 550/1236
+[ingest_pdf] эмбеддинги 600/1236
+[ingest_pdf] эмбеддинги 650/1236
+[ingest_pdf] эмбеддинги 700/1236
+[ingest_pdf] эмбеддинги 750/1236
+[ingest_pdf] эмбеддинги 800/1236
+[ingest_pdf] эмбеддинги 850/1236
+[ingest_pdf] эмбеддинги 900/1236
+[ingest_pdf] эмбеддинги 950/1236
+[ingest_pdf] эмбеддинги 1000/1236
+[ingest_pdf] эмбеддинги 1050/1236
+[ingest_pdf] эмбеддинги 1100/1236
+[ingest_pdf] эмбеддинги 1150/1236
+[ingest_pdf] эмбеддинги 1200/1236
+[ingest_pdf] готово: 1236 / 1236 чанков
+[ingest_pdf] старт: Химия 9 класс Габриелян О.С. 2024.pdf
+[offset] labels найдены, но тривиальны (дублируют PDF-номера), пропускаю
+[offset] все стратегии провалились, возвращаю 0 с conf=0.0
+[extract_pages] ./tmp_d3b2e4f56936a9856cf27ae7ee5aca87.pdf: 227 страниц
+[extract_pages] offset=+0, confidence=0.00
+[extract_pages] ⚠️  Низкая уверенность (0.00). Если номера страниц не совпадают — используйте manual_offset.
+[extract_pages] обработано 20/227 страниц
+[extract_pages] обработано 40/227 страниц
+[extract_pages] обработано 60/227 страниц
+[extract_pages] обработано 80/227 страниц
+[extract_pages] обработано 100/227 страниц
+[extract_pages] обработано 120/227 страниц
+[extract_pages] обработано 140/227 страниц
+[extract_pages] обработано 160/227 страниц
+[extract_pages] обработано 180/227 страниц
+[extract_pages] обработано 200/227 страниц
+[extract_pages] обработано 220/227 страниц
+[ingest_pdf] нарезано 1117 чанков
+[ingest_pdf] эмбеддинги 50/1117
+[ingest_pdf] эмбеддинги 100/1117
+[ingest_pdf] эмбеддинги 150/1117
+[ingest_pdf] эмбеддинги 200/1117
+[ingest_pdf] эмбеддинги 250/1117
+[ingest_pdf] эмбеддинги 300/1117
+[ingest_pdf] эмбеддинги 350/1117
+[ingest_pdf] эмбеддинги 400/1117
+[ingest_pdf] эмбеддинги 450/1117
+[ingest_pdf] эмбеддинги 500/1117
+[ingest_pdf] эмбеддинги 550/1117
+[ingest_pdf] эмбеддинги 600/1117
+[ingest_pdf] эмбеддинги 650/1117
+[ingest_pdf] эмбеддинги 700/1117
+[ingest_pdf] эмбеддинги 750/1117
+[ingest_pdf] эмбеддинги 800/1117
+[ingest_pdf] эмбеддинги 850/1117
+[ingest_pdf] эмбеддинги 900/1117
+[ingest_pdf] эмбеддинги 950/1117
+[ingest_pdf] эмбеддинги 1000/1117
+[ingest_pdf] эмбеддинги 1050/1117
+[ingest_pdf] эмбеддинги 1100/1117
+[ingest_pdf] готово: 1117 / 1117 чанков
+  Stopping...
+(.venv) PS C:\prototype 1\prototype 1>
